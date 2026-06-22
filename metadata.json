@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Layers",
+  "description": "An interactive, dark-themed deep space exploration hub with dynamic telemetry panels, spectrum analyzers, and cosmic layers traversal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
